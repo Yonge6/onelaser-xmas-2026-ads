@@ -3,5 +3,5 @@ OneLaser Christmas & Year-End 2026 - Meta ads
 1080x1080 (1:1) Feed
 1080x1920 (9:16) Stories/Reels - text and logo kept out of the top 15% and bottom 25%
 Hydra 7 Gen2 Pro: use "h7v1" ($8,399, limited promotional quantity) until it sells out, then "h7v2" ($8,999).
-Every ad shows the Affirm 24-month payment (marked †). Footer example: [price] over 24 monthly payments of [amount] at 9.99% APR with Affirm. Rates from 0–36% APR. Subject to eligibility and credit approval. CONFIRM THE AFFIRM APR BEFORE LAUNCH.
-02_Section179: three headlines for A/B testing - tax_monthly_* (lead), tax_deadline_*, tax_putwork_*. Section 179 legal line (*) at 24px on 1080-wide images.
+01_Christmas: every ad shows the Affirm 24-month payment (marked †). Footer example: [price] over 24 monthly payments of [amount] at 9.99% APR with Affirm. Rates from 0–36% APR. Subject to eligibility and credit approval. CONFIRM THE AFFIRM APR BEFORE LAUNCH.
+02_Section179: NO financing, sale + sale price only. Three headlines for A/B testing - tax_yearend_* (lead), tax_saleends_*, tax_save_*. Section 179 legal line (*) at 24px on 1080-wide images.
